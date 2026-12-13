@@ -21,11 +21,21 @@
 
 ## LT spice circuit diagram
 
+<img width="1600" height="1296" alt="image" src="https://github.com/user-attachments/assets/771f82d5-cdc1-4827-9117-20b62eb14481" />
+
 
 ## LT spice output graph
 
+<img width="1600" height="1145" alt="image" src="https://github.com/user-attachments/assets/e158d2ee-e999-4c73-ac9c-ee41996b3283" />
+
 ## Tabulation
+
+<img width="1545" height="734" alt="image" src="https://github.com/user-attachments/assets/d3c2b734-974b-4451-83f6-b46913a0d8d6" />
 
 ## calculation
 
+<img width="1576" height="1600" alt="image" src="https://github.com/user-attachments/assets/5d5a7b3f-5054-46c8-b93e-4f8868ad96cf" />
+
 ## result
+
+<img width="1600" height="535" alt="image" src="https://github.com/user-attachments/assets/e4d62bfc-28e2-46cc-9578-fe2fc8e63cca" />
